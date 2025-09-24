@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Clone</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+     <style>
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color:  #fc8019;
+    color: white;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffe5d1;
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+}
+
+.hero input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #fc8019;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.hero button:hover {
+    background-color: #e67300;
+}
+
+/* Food Items */
+.food-items {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.food-items h2 {
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 200px;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0 5px 0;
+}
+
+.card p {
+    color: #777;
+    font-size: 14px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fc8019;
+    color: white;
+}
+
+     </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Swiggy</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Restaurants</a>
+            <a href="#">Offers</a>
+            <a href="#">Cart</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Tasty meals, straight to your door</h1>
+        <input type="text" placeholder="Enter your location">
+        <button>Search</button>
+    </section>
+
+    <section class="food-items">
+        <h2>Popular Restaurants</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="piz.png">
+                <h3>Pizza Hub</h3>
+                <p>Italian, Fast Food</p>
+            </div>
+            <div class="card">
+                <img src="bur.png">
+                <h3>Burger Town</h3>
+                <p>Burgers, Fast Food</p>
+            </div>
+            <div class="card">
+                <img src="sushi.png">
+                <h3>Sushi Place</h3>
+                <p>Japanese, Sushi</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Swiggy Clone. All rights reserved.</p>
+    </footer>
+</body>
+</html>
